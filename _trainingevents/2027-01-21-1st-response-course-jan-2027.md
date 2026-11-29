@@ -18,7 +18,7 @@ event:
         - Young leaders
         - Adults
         - Leaders
-        - Leaders in training
+        - Leader in training
         - Inspire
         - Trefoil
     location:
