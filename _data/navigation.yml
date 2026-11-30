@@ -171,10 +171,22 @@ for-volunteers:
     - title: Unit volunteer requirements
       url: /volunteers/units/
   - title: Learning and development
-    url: /go/
+    url: /learning-and-development/
     items:
       - title: Accessing GO and the learning platform
         url: /go/
+      - title: Safer guiding training
+        url: /learning-and-development/safer-guiding/
+      - title: First aid training
+        url: /learning-and-development/first-aid/
+      - title: Trainer development programme
+        url: /learning-and-development/trainer-development-programme/
+      - title: Young leader development programme
+        url: /learning-and-development/young-leader-development-programme/
+      - title: Leader development programme
+        url: /learning-and-development/leader-development-programme/
+      - title: Mentoring
+        url: /learning-and-development/mentoring/
   - title: Volunteer vacancies
     url: /get-involved/vacancies/
   - title: Celebrate our members

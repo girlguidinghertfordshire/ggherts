@@ -15,6 +15,11 @@ groups:
         job_title: County environment and sustainability lead volunteer
         person_intro: Works with members and volunteers across the county to make Girlguiding Hertfordshire more sustainable and environmentally friendly.
         vacancyurl: /get-involved/vacancies/#county-environment-and-sustainability-lead-volunteer
+      - order: 4
+        job_title: County growth and retention lead volunteer
+        person_intro: Works to grow volunteer membership numbers and retain existing volunteers within the county. Supports existing volunteers to develop into qualified leaders.
+        vacancyurl: /get-involved/vacancies/#county-growth-and-retention-lead-volunteer
+        email: volunteer@girlguidinghertfordshire.org.uk
       - order: 6.5
         job_title: County young leader coordinator
         person_intro: Supports Guides, their leaders and commissioners with the Guide ready, set, lead - leadership resource; young leaders with the young leader development programme (YLDP) and young external volunteers, helping them develop their leadership skills.
