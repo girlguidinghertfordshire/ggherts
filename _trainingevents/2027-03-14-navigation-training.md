@@ -24,6 +24,7 @@ event:
         - Trefoil
     location:
         - 'Hertfordshire'
+        - 'Hertfordshire, Central'
 ---
 Calling all adventurers! Master the map, dust off your compass, and join this afternoon of navigation training for Guides, Rangers, young leaders and adults.
 
@@ -38,7 +39,7 @@ Join the Herts walking team for a practical, hands-on session designed to get yo
 **When:** Sunday 14 March 2027  
 **Time:** afternoon (specific timings to be confirmed)  
 **Who:** open to all Guides, Rangers, young leaders and adults across Hertfordshire.  
-**Where:** location reveal coming soon  
+**Where:** Radlett, Hertfordshire  
 **Requirements:** Participants will need to meet required safer guiding and first aid requirements. The walking team can advise on these.
 
 Email the walking team on <walking@girlguidinghertfordshire.org.uk> to book your place.
