@@ -23,9 +23,9 @@ event:
         - Leaders
         - Adults
     location:
-        - TBC
+        - 'Hertfordshire, West'
 ---
-This weekend, taking place on Saturday 6 to Sunday 7 February (previously advertised as 23 to 24 January), is for everyone intending to undertake practice, or assessed, Duke of Edinburgh (DofE) expeditions with Girlguiding in 2027.
+This weekend, taking place on Saturday 6 to Sunday 7 February at Gaddesden Row Guide Centre in Hemel Hempstead (HP2 6HG), is for everyone intending to undertake practice, or assessed, Duke of Edinburgh (DofE) expeditions with Girlguiding in 2027.
 
 All the main areas of Bronze expedition training will be covered, plus Silver DofE participants will learn to use eDofE, OS maps and plan their practice expedition. We will revise higher level navigation skills, first aid, food and expedition aims.
 

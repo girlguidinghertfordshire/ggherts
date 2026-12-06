@@ -1,7 +1,7 @@
 ---
 title: County growth and retention lead volunteer
 date: 2026-06-29T00:00:00Z
-image: /assets/images/2026/06/grow-retention-lead.webp
+image: /assets/images/2026/12/growth-retention-lead-v2.webp
 download: /assets/docs/2026/2026-04-county-growth-retention-lead-volunteer-job-description.pdf
 button_text: Role description
 categories:

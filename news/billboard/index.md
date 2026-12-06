@@ -44,12 +44,6 @@ description: Billboard is a monthly e-newsletter sent to all Girlguiding Hertfor
 
 ## Deadline dates for submission
 
-### 2026
-
-- December's issue: 30 November
-
-### 2027
-
 - January's issue: 18 December
 - February's issue: 27 January
 - March's issue: 24 February

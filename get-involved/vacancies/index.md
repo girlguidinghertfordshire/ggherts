@@ -13,6 +13,16 @@ author:
 permalink: /get-involved/vacancies/
 lastmod: 2022-04-24T07:01:49.097Z
 ---
+{% assign vacancies = site.vacancies | where: "categories","New" | sort: date | reverse %}
+{% if vacancies.size > 0 %}
+
+## New opportunity
+
+{% for vacancy in vacancies %}
+{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image apply=vacancy.apply apply-text=vacancy.apply_text deadline=vacancy.deadline %}
+{% endfor %}
+{% endif %}
+
 ## County teams
 
 We have some fantastic volunteers within Hertfordshire.
@@ -26,7 +36,7 @@ To support and give these volunteers guidance and a county vision, we are lookin
 ### Adventure and opportunities team
 
 {% for vacancy in vacancies %}
-{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image %}
+{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image apply=vacancy.apply apply-text=vacancy.apply_text deadline=vacancy.deadline %}
 {% endfor %}
 
 {% assign vacancies = site.vacancies | where: "categories","Member" | sort: date | reverse %}
@@ -34,11 +44,11 @@ To support and give these volunteers guidance and a county vision, we are lookin
 ### Membership support team
 
 {% if vacancies.size == 0 %}
-There are presently no vacancies within this team
+There are presently no vacancies within this team.
 {% endif %}
 
 {% for vacancy in vacancies %}
-{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image %}
+{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image apply=vacancy.apply apply-text=vacancy.apply_text deadline=vacancy.deadline %}
 {% endfor %}
 
 {% assign vacancies = site.vacancies | where: "categories","Promote" | sort: date | reverse %}
@@ -46,14 +56,14 @@ There are presently no vacancies within this team
 ### Promote and grow team
 
 {% for vacancy in vacancies %}
-{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image %}
+{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image apply=vacancy.apply apply-text=vacancy.apply_text deadline=vacancy.deadline %}
 {% endfor %}
 
-Details of any county staff vacancies can be found on the [jobs webpage.](/about-us/jobs/)
+## County trustee
 
 <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
   <div class="col p-4 d-flex flex-column position-static">
-    <h2 class="mb-0">County trustee</h2>
+    <h3 class="mb-0">County trustee Grassroots member</h3>
     <div class="card-text mb-auto">
     <p>We are looking for a grassroots county member aged 18+ to join our board of trustees.</p>
     <p>Our county trustees are responsible for setting the county's strategy and direction and play a key role in making sure the county achieves it's core purpose. They oversee the overall management and administration of the charity.</p>
@@ -72,6 +82,8 @@ Details of any county staff vacancies can be found on the [jobs webpage.](/about
   </div>
 </div>
 
+Details of any county staff vacancies can be found on the [jobs webpage.](/about-us/jobs/)
+
 {% assign vacancies = site.vacancies | where: "categories","Divisions" | sort: date | reverse %}
 {% if vacancies.size > 0 %}
 
@@ -82,7 +94,7 @@ Do you have what it takes to move Girlguiding forward across a whole division, w
 The division commissioner role can be done as a job share with the option of a division team created to enable delegation of some of the commissioner tasks.
 
 {% for vacancy in vacancies %}
-{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image %}
+{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image apply=vacancy.apply apply-text=vacancy.apply_text deadline=vacancy.deadline %}
 {% endfor %}
 {% endif %}
 {% assign vacancies = site.vacancies | where: "categories","ACC" | sort: date | reverse %}
@@ -95,6 +107,6 @@ The assistant county commissioner role undertakes duties assigned to them by the
 Could you be the right person to help and support the new county commissioner continue building on the great work that has been done over the previous 5 years?
 
 {% for vacancy in vacancies %}
-{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image %}
+{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image apply=vacancy.apply apply-text=vacancy.apply_text deadline=vacancy.deadline %}
 {% endfor %}
 {% endif %}

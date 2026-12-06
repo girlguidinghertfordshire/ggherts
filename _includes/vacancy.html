@@ -2,11 +2,18 @@
     <div class="col p-4 d-flex flex-column position-static">
         <h3 class="mb-0" id="{{ include.title | slugify }}">{{ include.title }}</h3>
         {% if include.deadline %}
-        <div class="mb-1 text-muted"><strong>Deadline for applications:</strong> {{include.deadline }}</div>
+        <div class="mb-1 text-muted"><strong>Closing date for applications:</strong> {{include.deadline }}</div>
         {% endif %}
         <div class="card-text mb-auto">{{ include.description | markdownify }}</div>
-        {% if include.download and include.button-text %}
-        <a href="{{ include.download }}" class="btn btn-primary download-link">{{include.button-text }}<span class="visually-hidden"> for {{include.title}}</span></a>
+        {% if include.download or include.apply %}
+        <p>
+            {% if include.download and include.button-text %}
+            <a href="{{ include.download }}" class="btn btn-primary download-link" target="_blank" rel="noopener">{{include.button-text }}<span class="visually-hidden"> for {{include.title}}</span></a>
+            {% endif %}
+            {% if include.apply %}
+            <a href="{{ include.apply }}" class="btn btn-primary external-link" target="_blank" rel="noopener">{{ include.apply-text | default: "Apply here" }}<span class="visually-hidden"> for {{include.title}}</span></a>
+            {% endif %}
+        </p>
         {% endif %}
     </div>
     <div class="col-auto d-none d-lg-block">

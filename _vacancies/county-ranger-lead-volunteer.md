@@ -2,7 +2,7 @@
 title: County Ranger lead volunteer
 published: true
 date: 2026-01-03T08:09:00z
-image: /assets/images/2026/01/ranger-lead-volunteer.webp
+image: /assets/images/2026/12/ranger-v2.webp
 download: "/assets/docs/2026/ranger-lead-volunteer-role-description-dec-2025.pdf"
 categories: 
     - Adventure

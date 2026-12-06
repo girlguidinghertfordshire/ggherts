@@ -9,7 +9,7 @@ event:
     contact_email: ''
     contact_number: ''
     book_now_link: ''
-    image: '/assets/images/2026/09/chalk-stream.webp'
+    image: '/assets/images/2026/12/chalk-stream-challenge.webp'
     type:
         - Activity
         - Social
@@ -32,7 +32,7 @@ Did you know that chalk streams are the UK's equivalent of a tropical rainforest
 
 - **When:** Saturday 12 June 2027
 - **Where:** St Albans
-- **Who:** open to all Rainbows, Brownies, and Guides
+- **Who:** Aimed at Rainbows and Brownies (Guides also welcome)
 
 ## What's the challenge?
 Become a chalk stream expert by taking part in fun, hands-on activities tailored for every age group:

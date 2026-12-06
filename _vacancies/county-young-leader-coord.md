@@ -2,7 +2,7 @@
 title: County young leader coordinator
 date: 2025-10-07T21:44:00 +01:00
 published: true
-image: /assets/images/2025/10/county-young-leader-coordinator.webp
+image: /assets/images/2026/12/county-young-leader-coordinator-v2.webp
 download: /assets/docs/2025/yl-role-description.pdf
 categories: 
     - County team

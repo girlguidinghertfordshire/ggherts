@@ -12,7 +12,7 @@ lastmod: 2026-11-30T00:00:00.000Z
 ---
 ## Venue (Indoor) risk assessment
 
-[Indoor risk assessment](/assets/docs/2026/hgc-venue-indoor-risk-assessment-26-27.docx){:.btn.btn-primary.download-link}{:target="_blank"}{:rel="noreferrer noopener"}
+[Indoor risk assessment](/assets/docs/2026/hgc-venue-indoor-risk-assessment-26-27v1.docx){:.btn.btn-primary.download-link}{:target="_blank"}{:rel="noreferrer noopener"}
 
 ## Outdoor risk assessment
 
@@ -24,7 +24,7 @@ lastmod: 2026-11-30T00:00:00.000Z
 
 ## Soft archery risk assessment
 
-[Soft archery risk assessment](/assets/docs/2026/hgc-soft-archery-risk-assessment-26-27.docx){:.btn.btn-primary.download-link}{:target="_blank"}{:rel="noreferrer noopener"}
+[Soft archery risk assessment](/assets/docs/2026/hgc-soft-archery-risk-assessment-26-27v1.docx){:.btn.btn-primary.download-link}{:target="_blank"}{:rel="noreferrer noopener"}
 
 ## Trim trail risk assessment
 

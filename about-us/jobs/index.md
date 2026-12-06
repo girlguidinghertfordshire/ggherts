@@ -15,7 +15,7 @@ Our small team of staff provide support and advice to the county commissioner te
 {% if vacancies.size > 0 %}
 Details of all of our current staff vacancies can be found below.
 {% for vacancy in vacancies %}
-{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image %}
+{% include vacancy.html title=vacancy.title description=vacancy.content button-text=vacancy.button_text download=vacancy.download img=vacancy.image apply=vacancy.apply apply-text=vacancy.apply_text deadline=vacancy.deadline %}
 {% endfor %}
 {% else %}
 There are currently no county staff vacancies.

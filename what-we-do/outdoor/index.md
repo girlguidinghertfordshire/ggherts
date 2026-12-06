@@ -6,7 +6,9 @@ toc: what-we-do
 banner_image: /assets/images/core/outdoor-banner.webp
 lastmod: 2022-09-29T21:12:37.291Z
 ---
-There are many outdoor [social events](/events/) and [training courses](/training/) offered by Girlguiding Hertfordshire.
+There are many outdoor [social events](/events/), activities and [training courses](/training/) offered by Girlguiding Hertfordshire. Take a look at the outdoor team's latest newsletter for details of the opportunities available.
+
+[Winter 2026 newsletter](/assets/docs/2026/outdoor-newsletter-winter-2026.pdf){:.btn.btn-primary.download-link}{:rel="noopener"}{:target="_blank"}
 
 ## Walking
 
