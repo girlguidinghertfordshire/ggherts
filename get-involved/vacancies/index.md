@@ -63,7 +63,7 @@ There are presently no vacancies within this team.
 
 <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
   <div class="col p-4 d-flex flex-column position-static">
-    <h3 class="mb-0">County trustee Grassroots member</h3>
+    <h3 class="mb-0">County trustee grassroots member</h3>
     <div class="card-text mb-auto">
     <p>We are looking for a grassroots county member aged 18+ to join our board of trustees.</p>
     <p>Our county trustees are responsible for setting the county's strategy and direction and play a key role in making sure the county achieves it's core purpose. They oversee the overall management and administration of the charity.</p>

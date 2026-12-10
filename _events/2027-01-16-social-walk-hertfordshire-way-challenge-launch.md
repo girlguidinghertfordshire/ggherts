@@ -52,6 +52,6 @@ For more information on these January walks, or to get started on your journey, 
 
 We hope that together we can complete all 16 different sections between January 2027 and July 2028.
 
-Why not join us for more walks in September?
+Book via email: <walking@girlguidinghertfordshire.org.uk> before 10 January.
 
 [11 September - Further Hertfordshire Way challenge walks](/event/hertfordshire-way-challenge-walks/){:.btn.btn-primary}

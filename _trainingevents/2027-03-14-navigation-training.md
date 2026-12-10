@@ -42,4 +42,4 @@ Join the Herts walking team for a practical, hands-on session designed to get yo
 **Where:** Radlett, Hertfordshire  
 **Requirements:** Participants will need to meet required safer guiding and first aid requirements. The walking team can advise on these.
 
-Email the walking team on <walking@girlguidinghertfordshire.org.uk> to book your place.
+Email the walking team on <walking@girlguidinghertfordshire.org.uk> to book your place before Thursday 7 January.
